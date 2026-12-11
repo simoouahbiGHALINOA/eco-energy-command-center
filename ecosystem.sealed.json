@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-energy-command-center",
+  "iv": "NIKgIXczg17JxXxd",
+  "authTag": "2G5Houfar8uagzfgwXXNVQ",
+  "ciphertext": "Ohnm5emM_pEO2jtGTFyT7wJrvr7NSM1HJU_1_eFXYDRuuJebaxgDd1FTP7kkW1AFQZKZwx77l0tbk9FRN_fVxt_8K80DBgbJSOIs2KKY3YCzGh7gbRQ6_JXLtKf9dVCyr4FTqN_dDb4IbBpCKxSuTHevPgNh3ZcLtanId47eilpQmeGGbXIy9mtOHCXuEJZfjuGM0TnKtc9v_X1gwbRM7-9ruwqQGZJtWASLUrJq-tZq-A-E5Y7Q-aKACoMSxhY5HI9OUY1PbyQ8pPvXB0d4txoMHmD-1XondhLnXyV1AgkLFSdmC5bxrJ9RIuDtc2osNpByyl3oQmAvuNnesQZnhnoJHWjnDDmYHcxTor40oyk9xByefwW75Fbqi-1u0ph3Ya41ws5HyuOUqfKYwlYEO5kiH_3o5boSiNfIgszKAir1OOMosLX7shVXiQqAIkimJIYC6SMEhxs3QEUq5htz5eeDWoTWUbdjKulbuMFy-b8uKJKEemMu6mPMs_q124e3Ys_tUTalAfn2joMZGJwABIV0BKWe7jdF3AonP91DoadIIiVkEHnFixpQ7LA2dQKGsIfD23j-N5STlWq4pbo-Gg8gUU38LXYmHtY6XD3929P9aGHTs-jW2dMNchuyOXaOE5XDn4m5-YVl9qkC7BMmRp01YUJq3LbWysNEYK8q8TZwSyaRkxRoXbDly0xbiEVjItQMbI5_-ivkvq-q2jN2cSuLepPPxN8IhAJpYux_cttfm5hnXXA461bWfZT_vvhiJA",
+  "encryptedAt": "2026-12-11T06:51:33.658Z"
+}
