@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-energy-command-center) | [README](https://github.com/simoouahbiGHALINOA/eco-energy-command-center#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-energy-command-center/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## ⚡️ Energy Command Center
+
+**About 🔌:** Cost-ranked demand response planning for flexible 🎛️ loads and battery reserves. | ECO-SYS
+
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-energy-command-center/](https://simoouahbighalinoa.github.io/eco-energy-command-center/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍓
+
+🐿 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
